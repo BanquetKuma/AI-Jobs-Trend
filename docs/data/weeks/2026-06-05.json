@@ -259,6 +259,7 @@
     "AIエージェント",
     "API設計",
     "Azure",
+    "Azure AI Foundry",
     "Azure OpenAI",
     "LLM",
     "LLM評価",
@@ -271,6 +272,7 @@
    "techs_req": [
     "API設計",
     "Azure",
+    "Azure AI Foundry",
     "PoC",
     "Python"
    ],

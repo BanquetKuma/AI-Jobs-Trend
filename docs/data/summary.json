@@ -1,23 +1,23 @@
 {
- "latest_week": "2026-11-27",
+ "latest_week": "2026-12-04",
  "latest": {
-  "projects": 8,
-  "new_projects": 7
+  "projects": 6,
+  "new_projects": 6
  },
  "totals": {
-  "weeks": 92,
-  "listings": 725,
-  "unique_projects": 670
+  "weeks": 93,
+  "listings": 731,
+  "unique_projects": 676
  },
  "distributions": {
   "position": [
    {
     "name": "AIエンジニア",
-    "count": 260
+    "count": 262
    },
    {
     "name": "データエンジニア",
-    "count": 96
+    "count": 98
    },
    {
     "name": "データアナリスト",
@@ -37,7 +37,7 @@
    },
    {
     "name": "PM/PdM",
-    "count": 37
+    "count": 38
    },
    {
     "name": "アプリエンジニア",
@@ -49,7 +49,7 @@
    },
    {
     "name": "データサイエンティスト",
-    "count": 11
+    "count": 12
    },
    {
     "name": "インフラエンジニア",
@@ -59,15 +59,15 @@
   "industry": [
    {
     "name": "不明",
-    "count": 294
+    "count": 296
    },
    {
     "name": "情報通信業",
-    "count": 53
+    "count": 56
    },
    {
     "name": "金融業",
-    "count": 51
+    "count": 52
    },
    {
     "name": "製造業",
@@ -285,11 +285,11 @@
   "workstyle": [
    {
     "name": "フルリモート",
-    "count": 325
+    "count": 329
    },
    {
     "name": "リモート・オンサイト併用",
-    "count": 290
+    "count": 292
    },
    {
     "name": "常駐",
@@ -307,32 +307,32 @@
   "position_latest": [
    {
     "name": "AIエンジニア",
-    "count": 4
+    "count": 2
    },
    {
-    "name": "AI導入コンサル",
-    "count": 3
+    "name": "データエンジニア",
+    "count": 2
    },
    {
-    "name": "ITコンサル",
+    "name": "PM/PdM",
+    "count": 1
+   },
+   {
+    "name": "データサイエンティスト",
     "count": 1
    }
   ],
   "industry_latest": [
    {
-    "name": "不明",
-    "count": 4
+    "name": "情報通信業",
+    "count": 3
    },
    {
-    "name": "金融業",
+    "name": "不明",
     "count": 2
    },
    {
-    "name": "卸小売業",
-    "count": 1
-   },
-   {
-    "name": "電気・ガス",
+    "name": "金融業",
     "count": 1
    }
   ],
@@ -351,7 +351,7 @@
    },
    {
     "name": "81〜100%",
-    "count": 649
+    "count": 655
    },
    {
     "name": "不明",
@@ -363,22 +363,22 @@
   {
    "name": "Python",
    "category": "プログラミング言語",
-   "count": 371
+   "count": 377
   },
   {
    "name": "SQL",
    "category": "プログラミング言語",
-   "count": 215
+   "count": 219
   },
   {
    "name": "機械学習",
    "category": "機械学習",
-   "count": 191
+   "count": 193
   },
   {
    "name": "AWS",
    "category": "クラウド基盤",
-   "count": 189
+   "count": 192
   },
   {
    "name": "生成AI",
@@ -388,22 +388,27 @@
   {
    "name": "要件定義",
    "category": "進め方・プロセス",
-   "count": 161
+   "count": 165
   },
   {
    "name": "LLM",
    "category": "生成AI",
-   "count": 148
+   "count": 149
   },
   {
    "name": "GCP",
    "category": "クラウド基盤",
-   "count": 126
+   "count": 129
   },
   {
    "name": "PoC",
    "category": "進め方・プロセス",
-   "count": 119
+   "count": 120
+  },
+  {
+   "name": "Azure",
+   "category": "クラウド基盤",
+   "count": 114
   },
   {
    "name": "Tableau",
@@ -411,69 +416,92 @@
    "count": 114
   },
   {
-   "name": "Azure",
-   "category": "クラウド基盤",
-   "count": 113
-  },
-  {
    "name": "API設計",
    "category": "アプリ開発",
-   "count": 102
+   "count": 103
   },
   {
    "name": "BigQuery",
    "category": "データ基盤",
-   "count": 89
+   "count": 91
   },
   {
    "name": "RAG",
    "category": "生成AI",
-   "count": 88
+   "count": 90
   },
   {
    "name": "AIエージェント",
    "category": "生成AI",
-   "count": 83
+   "count": 85
   },
   {
    "name": "DWH",
    "category": "データ基盤",
-   "count": 83
+   "count": 84
   },
   {
    "name": "ETL",
    "category": "データ基盤",
-   "count": 77
+   "count": 78
   },
   {
    "name": "Docker",
    "category": "開発基盤・運用",
-   "count": 70
+   "count": 71
+  },
+  {
+   "name": "Git",
+   "category": "開発基盤・運用",
+   "count": 69
   },
   {
    "name": "Power BI",
    "category": "データ基盤",
-   "count": 68
-  },
-  {
-   "name": "OpenAI API",
-   "category": "生成AI",
-   "count": 67
+   "count": 69
   }
  ],
  "rising": [
   {
+   "name": "AWS",
+   "category": "クラウド基盤",
+   "recent": 9,
+   "prev": 5,
+   "delta": 4
+  },
+  {
    "name": "PoC",
    "category": "進め方・プロセス",
    "recent": 9,
-   "prev": 6,
+   "prev": 5,
+   "delta": 4
+  },
+  {
+   "name": "Claude Code",
+   "category": "AI開発ツール",
+   "recent": 5,
+   "prev": 1,
+   "delta": 4
+  },
+  {
+   "name": "TypeScript",
+   "category": "プログラミング言語",
+   "recent": 4,
+   "prev": 0,
+   "delta": 4
+  },
+  {
+   "name": "GCP",
+   "category": "クラウド基盤",
+   "recent": 7,
+   "prev": 4,
    "delta": 3
   },
   {
-   "name": "OpenAI API",
-   "category": "生成AI",
-   "recent": 7,
-   "prev": 4,
+   "name": "Azure",
+   "category": "クラウド基盤",
+   "recent": 6,
+   "prev": 3,
    "delta": 3
   },
   {
@@ -484,53 +512,25 @@
    "delta": 3
   },
   {
-   "name": "Power BI",
-   "category": "データ基盤",
-   "recent": 3,
-   "prev": 0,
-   "delta": 3
-  },
-  {
-   "name": "Azure",
-   "category": "クラウド基盤",
-   "recent": 7,
-   "prev": 5,
+   "name": "要件定義",
+   "category": "進め方・プロセス",
+   "recent": 8,
+   "prev": 6,
    "delta": 2
   },
   {
-   "name": "API設計",
-   "category": "アプリ開発",
-   "recent": 5,
-   "prev": 3,
-   "delta": 2
-  },
-  {
-   "name": "Snowflake",
-   "category": "データ基盤",
-   "recent": 3,
-   "prev": 1,
-   "delta": 2
-  },
-  {
-   "name": "Claude Code",
-   "category": "AI開発ツール",
-   "recent": 3,
-   "prev": 1,
-   "delta": 2
-  },
-  {
-   "name": "LLM",
+   "name": "AIエージェント",
    "category": "生成AI",
    "recent": 8,
-   "prev": 7,
-   "delta": 1
+   "prev": 6,
+   "delta": 2
   },
   {
-   "name": "GCP",
-   "category": "クラウド基盤",
-   "recent": 5,
-   "prev": 4,
-   "delta": 1
+   "name": "Docker",
+   "category": "開発基盤・運用",
+   "recent": 4,
+   "prev": 2,
+   "delta": 2
   }
  ],
  "falling": [
@@ -538,42 +538,14 @@
    "name": "機械学習",
    "category": "機械学習",
    "recent": 5,
-   "prev": 13,
-   "delta": -8
+   "prev": 12,
+   "delta": -7
   },
   {
-   "name": "Python",
-   "category": "プログラミング言語",
-   "recent": 9,
-   "prev": 15,
-   "delta": -6
-  },
-  {
-   "name": "BigQuery",
+   "name": "DWH",
    "category": "データ基盤",
-   "recent": 1,
-   "prev": 6,
-   "delta": -5
-  },
-  {
-   "name": "PMO",
-   "category": "進め方・プロセス",
-   "recent": 0,
-   "prev": 5,
-   "delta": -5
-  },
-  {
-   "name": "MLOps",
-   "category": "開発基盤・運用",
-   "recent": 0,
-   "prev": 5,
-   "delta": -5
-  },
-  {
-   "name": "SQL",
-   "category": "プログラミング言語",
-   "recent": 4,
-   "prev": 8,
+   "recent": 3,
+   "prev": 7,
    "delta": -4
   },
   {
@@ -584,25 +556,53 @@
    "delta": -4
   },
   {
-   "name": "深層学習",
-   "category": "機械学習",
+   "name": "PMO",
+   "category": "進め方・プロセス",
    "recent": 0,
    "prev": 4,
    "delta": -4
+  },
+  {
+   "name": "BigQuery",
+   "category": "データ基盤",
+   "recent": 3,
+   "prev": 6,
+   "delta": -3
+  },
+  {
+   "name": "Claude",
+   "category": "生成AI",
+   "recent": 2,
+   "prev": 5,
+   "delta": -3
+  },
+  {
+   "name": "深層学習",
+   "category": "機械学習",
+   "recent": 0,
+   "prev": 3,
+   "delta": -3
+  },
+  {
+   "name": "MLOps",
+   "category": "開発基盤・運用",
+   "recent": 0,
+   "prev": 3,
+   "delta": -3
   },
   {
    "name": "因果推論",
    "category": "機械学習",
    "recent": 0,
-   "prev": 4,
-   "delta": -4
+   "prev": 3,
+   "delta": -3
   },
   {
-   "name": "scikit-learn",
+   "name": "需要予測",
    "category": "機械学習",
    "recent": 0,
-   "prev": 4,
-   "delta": -4
+   "prev": 3,
+   "delta": -3
   }
  ],
  "longest_running": [
@@ -766,16 +766,16 @@
    "rate": 0.821
   },
   {
-   "name": "Python",
-   "listings": 371,
-   "req": 297,
-   "rate": 0.801
+   "name": "SQL",
+   "listings": 219,
+   "req": 174,
+   "rate": 0.795
   },
   {
-   "name": "SQL",
-   "listings": 215,
-   "req": 171,
-   "rate": 0.795
+   "name": "Python",
+   "listings": 377,
+   "req": 299,
+   "rate": 0.793
   },
   {
    "name": "R",
@@ -784,16 +784,16 @@
    "rate": 0.75
   },
   {
-   "name": "AIコーディング支援",
-   "listings": 15,
-   "req": 11,
-   "rate": 0.733
-  },
-  {
    "name": "画像認識",
    "listings": 59,
    "req": 41,
    "rate": 0.695
+  },
+  {
+   "name": "AIコーディング支援",
+   "listings": 16,
+   "req": 11,
+   "rate": 0.688
   },
   {
    "name": "異常検知",
@@ -827,9 +827,9 @@
   },
   {
    "name": "機械学習",
-   "listings": 191,
-   "req": 123,
-   "rate": 0.644
+   "listings": 193,
+   "req": 124,
+   "rate": 0.642
   },
   {
    "name": "プロンプトエンジニアリング",
@@ -850,16 +850,16 @@
    "rate": 0.611
   },
   {
-   "name": "RAG",
-   "listings": 88,
-   "req": 52,
-   "rate": 0.591
+   "name": "Git",
+   "listings": 69,
+   "req": 40,
+   "rate": 0.58
   },
   {
-   "name": "Git",
-   "listings": 66,
-   "req": 38,
-   "rate": 0.576
+   "name": "RAG",
+   "listings": 90,
+   "req": 52,
+   "rate": 0.578
   },
   {
    "name": "生成AI",
@@ -869,15 +869,15 @@
   },
   {
    "name": "AWS",
-   "listings": 189,
-   "req": 107,
-   "rate": 0.566
+   "listings": 192,
+   "req": 109,
+   "rate": 0.568
   },
   {
    "name": "英語",
-   "listings": 54,
-   "req": 30,
-   "rate": 0.556
+   "listings": 55,
+   "req": 31,
+   "rate": 0.564
   }
  ],
  "must_rate_low": [
@@ -889,9 +889,9 @@
   },
   {
    "name": "GitHub Actions",
-   "listings": 18,
+   "listings": 19,
    "req": 2,
-   "rate": 0.111
+   "rate": 0.105
   },
   {
    "name": "音声認識・合成",
@@ -918,16 +918,16 @@
    "rate": 0.158
   },
   {
+   "name": "Vertex AI",
+   "listings": 22,
+   "req": 4,
+   "rate": 0.182
+  },
+  {
    "name": "マルチモーダル",
    "listings": 16,
    "req": 3,
    "rate": 0.188
-  },
-  {
-   "name": "Vertex AI",
-   "listings": 21,
-   "req": 4,
-   "rate": 0.19
   },
   {
    "name": "Power Platform",
@@ -1004,22 +1004,22 @@
    "listings": 59
   },
   {
-   "name": "Terraform",
-   "weeks": 1.15,
-   "fresh": 0.872,
-   "listings": 39
-  },
-  {
    "name": "BigQuery",
    "weeks": 1.14,
-   "fresh": 0.876,
-   "listings": 89
+   "fresh": 0.879,
+   "listings": 91
   },
   {
    "name": "Looker",
    "weeks": 1.14,
    "fresh": 0.877,
    "listings": 57
+  },
+  {
+   "name": "Terraform",
+   "weeks": 1.14,
+   "fresh": 0.878,
+   "listings": 41
   },
   {
    "name": "アジャイル",
@@ -1036,20 +1036,20 @@
   {
    "name": "SQL",
    "weeks": 1.11,
-   "fresh": 0.902,
-   "listings": 215
+   "fresh": 0.904,
+   "listings": 219
   },
   {
-   "name": "GCP",
+   "name": "Tableau",
    "weeks": 1.11,
-   "fresh": 0.905,
-   "listings": 126
+   "fresh": 0.904,
+   "listings": 114
   }
  ],
  "min_listings": 12,
  "rate": {
   "reported": 4,
-  "missing": 721,
+  "missing": 727,
   "min": 55,
   "max": 115,
   "median": 80,
@@ -1080,5 +1080,5 @@
    }
   ]
  },
- "commentary": "2026-11-27週の掲載は**8件（うち新規7件）**で、3週続いた7件から1件増えた。再掲はAI化導入コンサルタント/PM枠の1件のみ。\n\n直近8週の定着技術はOpenAI API（前期3→11件）が首位、生成AI（19→22件）が2位で前週と変わらず、**Claude（4→9件）が4位から3位に上がった**。Azure（9→12件）とRAG（6→9件）も順位を上げ、Copilot Studio（4→6件）は3位から6位に下がった。直近4配信と前の4配信の比較では、PoC（6→9件）、OpenAI API（4→7件）、アジャイル（1→4件）が伸び、機械学習（13→5件）、Python（15→9件）、BigQuery（6→1件）が落ちた。\n\n兆候リストは**Azure OpenAI（前期0→6件）が首位を維持**した。今週も金融・公共機関向け生成AIソリューションの提案～導入推進枠が、顧客ごとに専用のAzure環境を構築する前提でこれを含んでいる。2位・3位にはscikit-learnとVertex AI（ともに0→4件）が上がり、フィジカルAI（1→5件）は2位から4位に下がった。\n\nただし今週の中身で目を引くのは、**AIがロボットと組んで現場に出る枠が2件並んだ**ことだ。風力発電ブレードの劣化判定を自動化するAIモデル開発枠は、3D点群による凹凸判定、色味による腐食検知、太陽光由来のレーダー欠損の補完という3モデルを、乏しい学習データからアノテーション設計込みで1月末のプロトタイプまで一人で担う内容。フィジカルAIのリサーチャーエンジニア枠はVLAモデルで実機制御を実装し、製造・物流向けの技術検証から展示会対応まで担う。11/13配信にも同領域の枠があり、シミュレーション中心だったフィジカルAIが実機・現場寄りに動いている。\n\nもう一つは**顧客側が自分でモデルを作り、外部は研修とレビューで伴走する内製化支援の枠**が出たことだ。稼働20%・夜間土日可のデータサイエンティスト枠は、広告代理店に委託しているクーポン配布最適化モデルを顧客担当者がClaude Codeを使って自前で構築する前提で、外部には研修同席・モデルレビュー・仕様書作成支援だけを求めている。AI駆動開発テックリード枠もCursor／Claude／ChatGPT／Copilotの活用経験を必須に置き、要件定義から非機能要件まで一貫して担う人を求めており、AIコーディングツールは「使えること」ではなく「それで開発を回せること」が要件になってきた。\n\nポジションはAIエンジニア4・AI導入コンサル3・ITコンサル1で、**直近3配信で毎週出ていたBIエンジニア・データエンジニアの枠が今週はゼロ**だった。業界が明示されたのは金融業2（いずれもFISC対応に触れる）、卸小売業1、電気・ガス1。稼働形態は併用3・フルリモート2・常駐2・応相談1。"
+ "commentary": "2026-12-04週の掲載は**6件**で、前週の8件から2件減った。6件中4件が2027年1月開始で、年明けの体制づくりに向けた募集が中心になっている。\n\n直近8週の定着技術はOpenAI API（前期5→8件）が首位を保ち、**BigQuery（6→9件）が6位から2位に上がった**。RAG（7→10件）は3位のまま、アジャイル（3→5件）とDocker（4→6件）も順位を上げた。直近4配信と前の4配信の比較では、AWSとPoC（ともに5→9件）、Claude Code（1→5件）、TypeScript（0→4件）が伸び、機械学習（12→5件）、DWH（7→3件）、Looker（4→0件）、PMO（4→0件）が落ちた。\n\n兆候リストは**Terraform（前期1→5件）が3位から首位に上がり**、TypeScriptとCI/CD（ともに1→4件）が新たに2位・3位に入った。今週これをまとめて含むのが自治体向けAI PoCのリードエンジニア枠で、半年程度のPoCでありながら、GCPへの本番デプロイ、Terraformによる案件ごとの環境分離、GitHub ActionsでのCI/CD、権限管理や操作ログの保存、終了時のデータ削除報告までを一人で担う内容になっている。**PoCの枠でも本番運用とセキュリティ管理まで求められる**形だ。\n\n今週の中身で最も目を引くのは、**データ基盤の枠がコーディングエージェント前提で書かれ始めた**ことだ。製造業向けプラットフォーム会社のアナリティクスエンジニア枠（3名以上）は、実装の多くをClaude Codeなどで生成し、エンジニアは読み込んでレビュー・検証するスタイルを明記し、Claude CodeやCursorでの実装経験を必須に置いている。地方銀行向けのSnowflakeデータ連携枠もCortex Code等を使ったAI駆動開発の推進を業務に含め、キャッシュレス系のデータサイエンティスト枠もAIを活用した設計・コーディング経験を尚可に挙げた。SQLとPythonに求められる水準が「書けること」から「AIが生成したコードの妥当性を判断できること」に移っている。\n\nもう一つは、**エージェント開発の要件が特定ベンダーのフレームワーク名で指定された**ことだ。Azure AI基盤でのAIエージェント開発支援枠は、Microsoft Agent Frameworkの実装経験とFoundry IQ/Toolsのリソース連携知見を必須に置き、RAG構築やPython／C#の開発経験は尚可に回している。汎用的なLLM開発経験ではなく、その基盤の作法を知っていることが入口になっている。\n\nポジションはAIエンジニア2・データエンジニア2・PM/PdM1・データサイエンティスト1で、**前週ゼロだったデータエンジニアの枠が2件戻った**。業界が明示されたのは情報通信業3と金融業1。稼働形態はフルリモート4・リモートとオンサイトの併用2で、常駐の枠は無かった。"
 }

@@ -27,7 +27,7 @@ TECHS = [
     ("AWS",             "クラウド基盤", r"(?<![0-9A-Za-z_])AWS(?![0-9A-Za-z_])|Amazon Web Services"),
     ("Azure",           "クラウド基盤", r"Azure"),
     ("GCP",             "クラウド基盤", r"(?<![0-9A-Za-z_])GCP(?![0-9A-Za-z_])|Google Cloud"),
-    ("Azure AI Foundry","クラウド基盤", r"Azure\s*AI\s*Foundry|AI\s*Foundry"),
+    ("Azure AI Foundry","クラウド基盤", r"Azure\s*AI\s*Foundry|AI\s*Foundry|Microsoft\s*Foundry"),
     ("Azure OpenAI",    "クラウド基盤", r"Azure\s*OpenAI"),
     ("Amazon Bedrock",  "クラウド基盤", r"Bedrock"),
     ("Vertex AI",       "クラウド基盤", r"Vertex\s*AI"),

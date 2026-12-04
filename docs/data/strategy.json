@@ -4,11 +4,11 @@
   {
    "name": "Python",
    "cat": "プログラミング言語",
-   "recent": 24,
-   "prev": 33,
-   "delta": -9,
-   "growth": -0.257,
-   "total": 371,
+   "recent": 26,
+   "prev": 34,
+   "delta": -8,
+   "growth": -0.222,
+   "total": 377,
    "nvol": 1.0,
    "ngrowth": 0.0,
    "nvol_prev": 1.0,
@@ -18,70 +18,42 @@
   {
    "name": "生成AI",
    "cat": "生成AI",
-   "recent": 22,
-   "prev": 19,
-   "delta": 3,
-   "growth": 0.143,
+   "recent": 18,
+   "prev": 21,
+   "delta": -3,
+   "growth": -0.13,
    "total": 172,
-   "nvol": 0.9167,
-   "ngrowth": 0.0477,
-   "nvol_prev": 0.7241,
-   "ngrowth_prev": 0.0,
-   "group": "established"
+   "nvol": 0.6923,
+   "ngrowth": 0.0,
+   "nvol_prev": 0.9167,
+   "ngrowth_prev": 0.0477,
+   "group": null
   },
   {
    "name": "機械学習",
    "cat": "機械学習",
-   "recent": 18,
-   "prev": 23,
-   "delta": -5,
-   "growth": -0.2,
-   "total": 191,
-   "nvol": 0.75,
+   "recent": 17,
+   "prev": 24,
+   "delta": -7,
+   "growth": -0.269,
+   "total": 193,
+   "nvol": 0.6538,
    "ngrowth": 0.0,
-   "nvol_prev": 0.7241,
-   "ngrowth_prev": 0.018,
-   "group": null
-  },
-  {
-   "name": "AIエージェント",
-   "cat": "生成AI",
-   "recent": 16,
-   "prev": 18,
-   "delta": -2,
-   "growth": -0.1,
-   "total": 83,
-   "nvol": 0.6667,
-   "ngrowth": 0.0,
-   "nvol_prev": 0.5862,
-   "ngrowth_prev": 0.0224,
-   "group": null
-  },
-  {
-   "name": "LLM",
-   "cat": "生成AI",
-   "recent": 15,
-   "prev": 18,
-   "delta": -3,
-   "growth": -0.15,
-   "total": 148,
-   "nvol": 0.625,
-   "ngrowth": 0.0,
-   "nvol_prev": 0.5862,
+   "nvol_prev": 0.75,
    "ngrowth_prev": 0.0,
    "group": null
   },
   {
-   "name": "PoC",
-   "cat": "進め方・プロセス",
-   "recent": 15,
-   "prev": 16,
-   "delta": -1,
-   "growth": -0.056,
-   "total": 119,
-   "nvol": 0.625,
+   "name": "SQL",
+   "cat": "プログラミング言語",
+   "recent": 14,
+   "prev": 21,
+   "delta": -7,
+   "growth": -0.304,
+   "total": 219,
+   "nvol": 0.5385,
    "ngrowth": 0.0,
-   "nvol_prev": 0.3793,
+   "nvol_prev": 0.5,
    "ngrowth_prev": 0.0,
    "group": null
   },
@@ -89,223 +61,279 @@
    "name": "AWS",
    "cat": "クラウド基盤",
    "recent": 14,
-   "prev": 17,
-   "delta": -3,
-   "growth": -0.158,
-   "total": 189,
-   "nvol": 0.5833,
+   "prev": 19,
+   "delta": -5,
+   "growth": -0.238,
+   "total": 192,
+   "nvol": 0.5385,
    "ngrowth": 0.0,
-   "nvol_prev": 0.4828,
+   "nvol_prev": 0.5833,
    "ngrowth_prev": 0.0,
    "group": null
   },
   {
-   "name": "SQL",
-   "cat": "プログラミング言語",
-   "recent": 12,
-   "prev": 20,
-   "delta": -8,
-   "growth": -0.364,
-   "total": 215,
-   "nvol": 0.5,
+   "name": "要件定義",
+   "cat": "進め方・プロセス",
+   "recent": 14,
+   "prev": 24,
+   "delta": -10,
+   "growth": -0.385,
+   "total": 165,
+   "nvol": 0.5385,
    "ngrowth": 0.0,
-   "nvol_prev": 0.5172,
+   "nvol_prev": 0.4583,
+   "ngrowth_prev": 0.0,
+   "group": null
+  },
+  {
+   "name": "LLM",
+   "cat": "生成AI",
+   "recent": 14,
+   "prev": 20,
+   "delta": -6,
+   "growth": -0.273,
+   "total": 149,
+   "nvol": 0.5385,
+   "ngrowth": 0.0,
+   "nvol_prev": 0.625,
+   "ngrowth_prev": 0.0,
+   "group": null
+  },
+  {
+   "name": "PoC",
+   "cat": "進め方・プロセス",
+   "recent": 14,
+   "prev": 16,
+   "delta": -2,
+   "growth": -0.111,
+   "total": 120,
+   "nvol": 0.5385,
+   "ngrowth": 0.0,
+   "nvol_prev": 0.625,
+   "ngrowth_prev": 0.0,
+   "group": null
+  },
+  {
+   "name": "AIエージェント",
+   "cat": "生成AI",
+   "recent": 14,
+   "prev": 20,
+   "delta": -6,
+   "growth": -0.273,
+   "total": 85,
+   "nvol": 0.5385,
+   "ngrowth": 0.0,
+   "nvol_prev": 0.6667,
+   "ngrowth_prev": 0.0,
+   "group": null
+  },
+  {
+   "name": "GCP",
+   "cat": "クラウド基盤",
+   "recent": 11,
+   "prev": 10,
+   "delta": 1,
+   "growth": 0.083,
+   "total": 129,
+   "nvol": 0.4231,
+   "ngrowth": 0.0623,
+   "nvol_prev": 0.375,
+   "ngrowth_prev": 0.0,
+   "group": "established"
+  },
+  {
+   "name": "RAG",
+   "cat": "生成AI",
+   "recent": 10,
+   "prev": 7,
+   "delta": 3,
+   "growth": 0.333,
+   "total": 90,
+   "nvol": 0.3846,
+   "ngrowth": 0.2498,
+   "nvol_prev": 0.375,
+   "ngrowth_prev": 0.125,
+   "group": "established"
+  },
+  {
+   "name": "DWH",
+   "cat": "データ基盤",
+   "recent": 10,
+   "prev": 10,
+   "delta": 0,
+   "growth": 0.0,
+   "total": 84,
+   "nvol": 0.3846,
+   "ngrowth": 0.0,
+   "nvol_prev": 0.375,
    "ngrowth_prev": 0.0,
    "group": null
   },
   {
    "name": "Azure",
    "cat": "クラウド基盤",
-   "recent": 12,
-   "prev": 9,
-   "delta": 3,
-   "growth": 0.273,
-   "total": 113,
-   "nvol": 0.5,
-   "ngrowth": 0.091,
-   "nvol_prev": 0.4138,
-   "ngrowth_prev": 0.0668,
-   "group": "established"
-  },
-  {
-   "name": "要件定義",
-   "cat": "進め方・プロセス",
-   "recent": 11,
-   "prev": 24,
-   "delta": -13,
-   "growth": -0.5,
-   "total": 161,
-   "nvol": 0.4583,
+   "recent": 9,
+   "prev": 13,
+   "delta": -4,
+   "growth": -0.267,
+   "total": 114,
+   "nvol": 0.3462,
    "ngrowth": 0.0,
-   "nvol_prev": 0.3793,
-   "ngrowth_prev": 0.0,
+   "nvol_prev": 0.5,
+   "ngrowth_prev": 0.091,
    "group": null
-  },
-  {
-   "name": "OpenAI API",
-   "cat": "生成AI",
-   "recent": 11,
-   "prev": 3,
-   "delta": 8,
-   "growth": 1.6,
-   "total": 67,
-   "nvol": 0.4583,
-   "ngrowth": 0.5333,
-   "nvol_prev": 0.3103,
-   "ngrowth_prev": 0.3332,
-   "group": "established"
   },
   {
    "name": "Tableau",
    "cat": "データ基盤",
-   "recent": 10,
-   "prev": 10,
-   "delta": 0,
-   "growth": 0.0,
-   "total": 114,
-   "nvol": 0.4167,
-   "ngrowth": 0.0,
-   "nvol_prev": 0.3793,
-   "ngrowth_prev": 0.12,
-   "group": null
-  },
-  {
-   "name": "GCP",
-   "cat": "クラウド基盤",
    "recent": 9,
-   "prev": 10,
-   "delta": -1,
-   "growth": -0.083,
-   "total": 126,
-   "nvol": 0.375,
+   "prev": 11,
+   "delta": -2,
+   "growth": -0.154,
+   "total": 114,
+   "nvol": 0.3462,
    "ngrowth": 0.0,
-   "nvol_prev": 0.3103,
+   "nvol_prev": 0.4167,
    "ngrowth_prev": 0.0,
    "group": null
   },
   {
-   "name": "RAG",
-   "cat": "生成AI",
+   "name": "BigQuery",
+   "cat": "データ基盤",
    "recent": 9,
    "prev": 6,
    "delta": 3,
    "growth": 0.375,
-   "total": 88,
-   "nvol": 0.375,
-   "ngrowth": 0.125,
-   "nvol_prev": 0.3448,
-   "ngrowth_prev": 0.0,
-   "group": "established"
-  },
-  {
-   "name": "DWH",
-   "cat": "データ基盤",
-   "recent": 9,
-   "prev": 10,
-   "delta": -1,
-   "growth": -0.083,
-   "total": 83,
-   "nvol": 0.375,
-   "ngrowth": 0.0,
-   "nvol_prev": 0.3448,
-   "ngrowth_prev": 0.08,
-   "group": null
-  },
-  {
-   "name": "Claude",
-   "cat": "生成AI",
-   "recent": 9,
-   "prev": 4,
-   "delta": 5,
-   "growth": 0.833,
-   "total": 31,
-   "nvol": 0.375,
-   "ngrowth": 0.2777,
-   "nvol_prev": 0.2759,
-   "ngrowth_prev": 0.1716,
+   "total": 91,
+   "nvol": 0.3462,
+   "ngrowth": 0.2813,
+   "nvol_prev": 0.2917,
+   "ngrowth_prev": 0.0417,
    "group": "established"
   },
   {
    "name": "API設計",
    "cat": "アプリ開発",
    "recent": 8,
-   "prev": 7,
-   "delta": 1,
-   "growth": 0.111,
-   "total": 102,
-   "nvol": 0.3333,
-   "ngrowth": 0.037,
-   "nvol_prev": 0.2414,
+   "prev": 6,
+   "delta": 2,
+   "growth": 0.25,
+   "total": 103,
+   "nvol": 0.3077,
+   "ngrowth": 0.1875,
+   "nvol_prev": 0.3333,
+   "ngrowth_prev": 0.037,
+   "group": "established"
+  },
+  {
+   "name": "OpenAI API",
+   "cat": "生成AI",
+   "recent": 8,
+   "prev": 5,
+   "delta": 3,
+   "growth": 0.429,
+   "total": 67,
+   "nvol": 0.3077,
+   "ngrowth": 0.3218,
+   "nvol_prev": 0.4583,
+   "ngrowth_prev": 0.5333,
+   "group": "established"
+  },
+  {
+   "name": "Git",
+   "cat": "開発基盤・運用",
+   "recent": 7,
+   "prev": 5,
+   "delta": 2,
+   "growth": 0.286,
+   "total": 69,
+   "nvol": 0.2692,
+   "ngrowth": 0.2146,
+   "nvol_prev": 0.1667,
    "ngrowth_prev": 0.0,
    "group": "established"
   },
   {
-   "name": "BigQuery",
-   "cat": "データ基盤",
+   "name": "Claude",
+   "cat": "生成AI",
    "recent": 7,
    "prev": 6,
    "delta": 1,
    "growth": 0.125,
-   "total": 89,
-   "nvol": 0.2917,
-   "ngrowth": 0.0417,
-   "nvol_prev": 0.2414,
-   "ngrowth_prev": 0.05,
-   "group": "established"
-  },
-  {
-   "name": "プロンプトエンジニアリング",
-   "cat": "生成AI",
-   "recent": 6,
-   "prev": 6,
-   "delta": 0,
-   "growth": 0.0,
-   "total": 39,
-   "nvol": 0.25,
-   "ngrowth": 0.0,
-   "nvol_prev": 0.2414,
-   "ngrowth_prev": 0.05,
-   "group": null
-  },
-  {
-   "name": "Azure OpenAI",
-   "cat": "クラウド基盤",
-   "recent": 6,
-   "prev": 0,
-   "delta": 6,
-   "growth": 3.0,
-   "total": 26,
-   "nvol": 0.25,
-   "ngrowth": 1.0,
-   "nvol_prev": 0.1724,
-   "ngrowth_prev": 1.0,
-   "group": "emerging"
-  },
-  {
-   "name": "Copilot Studio",
-   "cat": "AI開発ツール",
-   "recent": 6,
-   "prev": 4,
-   "delta": 2,
-   "growth": 0.333,
-   "total": 18,
-   "nvol": 0.25,
-   "ngrowth": 0.111,
-   "nvol_prev": 0.2069,
-   "ngrowth_prev": 0.24,
+   "total": 31,
+   "nvol": 0.2692,
+   "ngrowth": 0.0938,
+   "nvol_prev": 0.375,
+   "ngrowth_prev": 0.2777,
    "group": "established"
   },
   {
    "name": "Docker",
    "cat": "開発基盤・運用",
-   "recent": 5,
-   "prev": 5,
+   "recent": 6,
+   "prev": 4,
+   "delta": 2,
+   "growth": 0.333,
+   "total": 71,
+   "nvol": 0.2308,
+   "ngrowth": 0.2498,
+   "nvol_prev": 0.2083,
+   "ngrowth_prev": 0.0,
+   "group": "established"
+  },
+  {
+   "name": "Snowflake",
+   "cat": "データ基盤",
+   "recent": 6,
+   "prev": 6,
    "delta": 0,
    "growth": 0.0,
-   "total": 70,
-   "nvol": 0.2083,
+   "total": 57,
+   "nvol": 0.2308,
    "ngrowth": 0.0,
-   "nvol_prev": 0.1379,
+   "nvol_prev": 0.1667,
+   "ngrowth_prev": 0.0,
+   "group": null
+  },
+  {
+   "name": "Claude Code",
+   "cat": "AI開発ツール",
+   "recent": 6,
+   "prev": 8,
+   "delta": -2,
+   "growth": -0.2,
+   "total": 23,
+   "nvol": 0.2308,
+   "ngrowth": 0.0,
+   "nvol_prev": 0.1667,
+   "ngrowth_prev": 0.0,
+   "group": null
+  },
+  {
+   "name": "AIコーディング支援",
+   "cat": "AI開発ツール",
+   "recent": 6,
+   "prev": 8,
+   "delta": -2,
+   "growth": -0.2,
+   "total": 16,
+   "nvol": 0.2308,
+   "ngrowth": 0.0,
+   "nvol_prev": 0.2083,
+   "ngrowth_prev": 0.0,
+   "group": null
+  },
+  {
+   "name": "ETL",
+   "cat": "データ基盤",
+   "recent": 5,
+   "prev": 9,
+   "delta": -4,
+   "growth": -0.364,
+   "total": 78,
+   "nvol": 0.1923,
+   "ngrowth": 0.0,
+   "nvol_prev": 0.1667,
    "ngrowth_prev": 0.0,
    "group": null
   },
@@ -313,111 +341,55 @@
    "name": "アジャイル",
    "cat": "進め方・プロセス",
    "recent": 5,
-   "prev": 5,
-   "delta": 0,
-   "growth": 0.0,
-   "total": 57,
-   "nvol": 0.2083,
-   "ngrowth": 0.0,
-   "nvol_prev": 0.1034,
-   "ngrowth_prev": 0.0,
-   "group": null
-  },
-  {
-   "name": "PMO",
-   "cat": "進め方・プロセス",
-   "recent": 5,
-   "prev": 5,
-   "delta": 0,
-   "growth": 0.0,
-   "total": 48,
-   "nvol": 0.2083,
-   "ngrowth": 0.0,
-   "nvol_prev": 0.2069,
-   "ngrowth_prev": 0.0572,
-   "group": null
-  },
-  {
-   "name": "MLOps",
-   "cat": "開発基盤・運用",
-   "recent": 5,
-   "prev": 8,
-   "delta": -3,
-   "growth": -0.3,
-   "total": 46,
-   "nvol": 0.2083,
-   "ngrowth": 0.0,
-   "nvol_prev": 0.2069,
-   "ngrowth_prev": 0.0,
-   "group": null
-  },
-  {
-   "name": "LLM評価",
-   "cat": "生成AI",
-   "recent": 5,
    "prev": 3,
    "delta": 2,
    "growth": 0.4,
-   "total": 23,
-   "nvol": 0.2083,
-   "ngrowth": 0.1333,
-   "nvol_prev": 0.1724,
-   "ngrowth_prev": 0.16,
+   "total": 57,
+   "nvol": 0.1923,
+   "ngrowth": 0.3001,
+   "nvol_prev": 0.2083,
+   "ngrowth_prev": 0.0,
    "group": "established"
   },
   {
-   "name": "AIコーディング支援",
-   "cat": "AI開発ツール",
-   "recent": 5,
-   "prev": 8,
-   "delta": -3,
-   "growth": -0.3,
-   "total": 15,
-   "nvol": 0.2083,
-   "ngrowth": 0.0,
-   "nvol_prev": 0.1379,
-   "ngrowth_prev": 0.0,
-   "group": null
-  },
-  {
-   "name": "フィジカルAI",
-   "cat": "機械学習",
+   "name": "Terraform",
+   "cat": "クラウド基盤",
    "recent": 5,
    "prev": 1,
    "delta": 4,
    "growth": 1.333,
-   "total": 10,
-   "nvol": 0.2083,
-   "ngrowth": 0.4443,
-   "nvol_prev": 0.1724,
-   "ngrowth_prev": 1.0,
+   "total": 41,
+   "nvol": 0.1923,
+   "ngrowth": 1.0,
+   "nvol_prev": 0.125,
+   "ngrowth_prev": 0.2223,
    "group": "emerging"
   },
   {
-   "name": "ETL",
-   "cat": "データ基盤",
-   "recent": 4,
-   "prev": 9,
-   "delta": -5,
-   "growth": -0.455,
-   "total": 77,
-   "nvol": 0.1667,
+   "name": "プロンプトエンジニアリング",
+   "cat": "生成AI",
+   "recent": 5,
+   "prev": 7,
+   "delta": -2,
+   "growth": -0.222,
+   "total": 39,
+   "nvol": 0.1923,
    "ngrowth": 0.0,
-   "nvol_prev": 0.1724,
+   "nvol_prev": 0.25,
    "ngrowth_prev": 0.0,
    "group": null
   },
   {
-   "name": "Git",
-   "cat": "開発基盤・運用",
+   "name": "Power BI",
+   "cat": "データ基盤",
    "recent": 4,
-   "prev": 6,
-   "delta": -2,
-   "growth": -0.25,
-   "total": 66,
-   "nvol": 0.1667,
+   "prev": 7,
+   "delta": -3,
+   "growth": -0.333,
+   "total": 69,
+   "nvol": 0.1538,
    "ngrowth": 0.0,
-   "nvol_prev": 0.1379,
+   "nvol_prev": 0.125,
    "ngrowth_prev": 0.0,
    "group": null
   },
@@ -429,109 +401,77 @@
    "delta": -2,
    "growth": -0.25,
    "total": 57,
-   "nvol": 0.1667,
+   "nvol": 0.1538,
    "ngrowth": 0.0,
-   "nvol_prev": 0.1379,
+   "nvol_prev": 0.1667,
    "ngrowth_prev": 0.0,
    "group": null
   },
   {
-   "name": "Snowflake",
-   "cat": "データ基盤",
+   "name": "PMO",
+   "cat": "進め方・プロセス",
    "recent": 4,
    "prev": 6,
    "delta": -2,
    "growth": -0.25,
-   "total": 55,
-   "nvol": 0.1667,
-   "ngrowth": 0.0,
-   "nvol_prev": 0.2414,
-   "ngrowth_prev": 0.2,
-   "group": null
-  },
-  {
-   "name": "深層学習",
-   "cat": "機械学習",
-   "recent": 4,
-   "prev": 8,
-   "delta": -4,
-   "growth": -0.4,
-   "total": 51,
-   "nvol": 0.1667,
-   "ngrowth": 0.0,
-   "nvol_prev": 0.2414,
-   "ngrowth_prev": 0.0,
-   "group": null
-  },
-  {
-   "name": "PyTorch",
-   "cat": "機械学習",
-   "recent": 4,
-   "prev": 9,
-   "delta": -5,
-   "growth": -0.455,
    "total": 48,
-   "nvol": 0.1667,
+   "nvol": 0.1538,
    "ngrowth": 0.0,
-   "nvol_prev": 0.1724,
+   "nvol_prev": 0.2083,
    "ngrowth_prev": 0.0,
    "group": null
   },
   {
-   "name": "因果推論",
-   "cat": "機械学習",
+   "name": "TypeScript",
+   "cat": "プログラミング言語",
    "recent": 4,
-   "prev": 4,
-   "delta": 0,
-   "growth": 0.0,
-   "total": 40,
-   "nvol": 0.1667,
-   "ngrowth": 0.0,
-   "nvol_prev": 0.1379,
-   "ngrowth_prev": 0.0,
-   "group": null
-  },
-  {
-   "name": "scikit-learn",
-   "cat": "機械学習",
-   "recent": 4,
-   "prev": 0,
-   "delta": 4,
-   "growth": 2.0,
-   "total": 28,
-   "nvol": 0.1667,
-   "ngrowth": 0.6667,
-   "nvol_prev": 0.1379,
-   "ngrowth_prev": 0.8,
+   "prev": 1,
+   "delta": 3,
+   "growth": 1.0,
+   "total": 38,
+   "nvol": 0.1538,
+   "ngrowth": 0.7502,
    "group": "emerging"
   },
   {
-   "name": "Claude Code",
+   "name": "CI/CD",
+   "cat": "開発基盤・運用",
+   "recent": 4,
+   "prev": 1,
+   "delta": 3,
+   "growth": 1.0,
+   "total": 37,
+   "nvol": 0.1538,
+   "ngrowth": 0.7502,
+   "group": "emerging"
+  },
+  {
+   "name": "Databricks",
+   "cat": "データ基盤",
+   "recent": 4,
+   "prev": 3,
+   "delta": 1,
+   "growth": 0.2,
+   "total": 34,
+   "nvol": 0.1538,
+   "ngrowth": 0.15,
+   "nvol_prev": 0.125,
+   "ngrowth_prev": 0.0,
+   "group": null
+  },
+  {
+   "name": "Copilot Studio",
    "cat": "AI開発ツール",
    "recent": 4,
-   "prev": 8,
-   "delta": -4,
-   "growth": -0.4,
-   "total": 21,
-   "nvol": 0.1667,
+   "prev": 6,
+   "delta": -2,
+   "growth": -0.25,
+   "total": 18,
+   "nvol": 0.1538,
    "ngrowth": 0.0,
-   "nvol_prev": 0.1034,
-   "ngrowth_prev": 0.0,
+   "nvol_prev": 0.25,
+   "ngrowth_prev": 0.111,
    "group": null
-  },
-  {
-   "name": "Vertex AI",
-   "cat": "クラウド基盤",
-   "recent": 4,
-   "prev": 0,
-   "delta": 4,
-   "growth": 2.0,
-   "total": 21,
-   "nvol": 0.1667,
-   "ngrowth": 0.6667,
-   "nvol_prev": 0.1379,
-   "ngrowth_prev": 0.8,
-   "group": "emerging"
   },
   {
    "name": "Power Platform",
@@ -541,65 +481,93 @@
    "delta": 3,
    "growth": 1.0,
    "total": 14,
-   "nvol": 0.1667,
-   "ngrowth": 0.3333,
-   "nvol_prev": 0.1034,
-   "ngrowth_prev": 0.2668,
+   "nvol": 0.1538,
+   "ngrowth": 0.7502,
+   "nvol_prev": 0.1667,
+   "ngrowth_prev": 0.3333,
    "group": "emerging"
   },
   {
    "name": "強化学習",
    "cat": "機械学習",
    "recent": 4,
-   "prev": 3,
-   "delta": 1,
-   "growth": 0.2,
+   "prev": 2,
+   "delta": 2,
+   "growth": 0.5,
    "total": 13,
-   "nvol": 0.1667,
-   "ngrowth": 0.0667,
-   "nvol_prev": 0.1379,
-   "ngrowth_prev": 0.2,
-   "group": null
+   "nvol": 0.1538,
+   "ngrowth": 0.3751,
+   "nvol_prev": 0.1667,
+   "ngrowth_prev": 0.0667,
+   "group": "emerging"
   },
   {
-   "name": "Power BI",
-   "cat": "データ基盤",
+   "name": "フィジカルAI",
+   "cat": "機械学習",
+   "recent": 4,
+   "prev": 2,
+   "delta": 2,
+   "growth": 0.5,
+   "total": 10,
+   "nvol": 0.1538,
+   "ngrowth": 0.3751,
+   "nvol_prev": 0.2083,
+   "ngrowth_prev": 0.4443,
+   "group": "emerging"
+  },
+  {
+   "name": "深層学習",
+   "cat": "機械学習",
    "recent": 3,
    "prev": 8,
    "delta": -5,
    "growth": -0.5,
-   "total": 68,
-   "nvol": 0.125,
+   "total": 51,
+   "nvol": 0.1154,
    "ngrowth": 0.0,
-   "nvol_prev": 0.1379,
+   "nvol_prev": 0.1667,
    "ngrowth_prev": 0.0,
    "group": null
   },
   {
-   "name": "pandas/NumPy",
+   "name": "PyTorch",
    "cat": "機械学習",
    "recent": 3,
-   "prev": 2,
-   "delta": 1,
-   "growth": 0.25,
-   "total": 40,
-   "nvol": 0.125,
-   "ngrowth": 0.0833,
-   "nvol_prev": 0.1379,
-   "ngrowth_prev": 0.2,
+   "prev": 8,
+   "delta": -5,
+   "growth": -0.5,
+   "total": 48,
+   "nvol": 0.1154,
+   "ngrowth": 0.0,
+   "nvol_prev": 0.1667,
+   "ngrowth_prev": 0.0,
    "group": null
   },
   {
-   "name": "Terraform",
-   "cat": "クラウド基盤",
+   "name": "MLOps",
+   "cat": "開発基盤・運用",
    "recent": 3,
-   "prev": 1,
-   "delta": 2,
-   "growth": 0.667,
-   "total": 39,
-   "nvol": 0.125,
-   "ngrowth": 0.2223,
-   "nvol_prev": 0.069,
+   "prev": 9,
+   "delta": -6,
+   "growth": -0.545,
+   "total": 46,
+   "nvol": 0.1154,
+   "ngrowth": 0.0,
+   "nvol_prev": 0.2083,
+   "ngrowth_prev": 0.0,
+   "group": null
+  },
+  {
+   "name": "因果推論",
+   "cat": "機械学習",
+   "recent": 3,
+   "prev": 5,
+   "delta": -2,
+   "growth": -0.286,
+   "total": 40,
+   "nvol": 0.1154,
+   "ngrowth": 0.0,
+   "nvol_prev": 0.1667,
    "ngrowth_prev": 0.0,
    "group": null
   },
@@ -611,66 +579,64 @@
    "delta": -3,
    "growth": -0.375,
    "total": 37,
-   "nvol": 0.125,
+   "nvol": 0.1154,
    "ngrowth": 0.0,
-   "nvol_prev": 0.1034,
+   "nvol_prev": 0.125,
    "ngrowth_prev": 0.0,
    "group": null
   },
   {
-   "name": "Databricks",
+   "name": "dbt",
    "cat": "データ基盤",
    "recent": 3,
-   "prev": 3,
-   "delta": 0,
-   "growth": 0.0,
-   "total": 33,
-   "nvol": 0.125,
-   "ngrowth": 0.0,
-   "nvol_prev": 0.1379,
-   "ngrowth_prev": 0.08,
+   "prev": 2,
+   "delta": 1,
+   "growth": 0.25,
+   "total": 36,
+   "nvol": 0.1154,
+   "ngrowth": 0.1875,
    "group": null
   },
   {
-   "name": "時系列分析",
-   "cat": "機械学習",
+   "name": "Azure OpenAI",
+   "cat": "クラウド基盤",
    "recent": 3,
    "prev": 3,
    "delta": 0,
    "growth": 0.0,
-   "total": 31,
-   "nvol": 0.125,
+   "total": 26,
+   "nvol": 0.1154,
    "ngrowth": 0.0,
-   "nvol_prev": 0.069,
-   "ngrowth_prev": 0.0,
+   "nvol_prev": 0.25,
+   "ngrowth_prev": 1.0,
    "group": null
   },
   {
-   "name": "TensorFlow",
-   "cat": "機械学習",
+   "name": "LLM評価",
+   "cat": "生成AI",
    "recent": 3,
-   "prev": 6,
-   "delta": -3,
-   "growth": -0.375,
-   "total": 29,
-   "nvol": 0.125,
+   "prev": 4,
+   "delta": -1,
+   "growth": -0.167,
+   "total": 23,
+   "nvol": 0.1154,
    "ngrowth": 0.0,
-   "nvol_prev": 0.1379,
-   "ngrowth_prev": 0.0,
+   "nvol_prev": 0.2083,
+   "ngrowth_prev": 0.1333,
    "group": null
   },
   {
-   "name": "Dify",
-   "cat": "AI開発ツール",
+   "name": "Vertex AI",
+   "cat": "クラウド基盤",
    "recent": 3,
-   "prev": 1,
-   "delta": 2,
-   "growth": 0.667,
-   "total": 25,
-   "nvol": 0.125,
-   "ngrowth": 0.2223,
-   "nvol_prev": 0.1034,
-   "ngrowth_prev": 0.2668,
+   "prev": 2,
+   "delta": 1,
+   "growth": 0.25,
+   "total": 22,
+   "nvol": 0.1154,
+   "ngrowth": 0.1875,
+   "nvol_prev": 0.1667,
+   "ngrowth_prev": 0.6667,
    "group": null
   },
   {
@@ -681,10 +647,10 @@
    "delta": 2,
    "growth": 0.667,
    "total": 20,
-   "nvol": 0.125,
-   "ngrowth": 0.2223,
-   "nvol_prev": 0.069,
-   "ngrowth_prev": 0.0,
+   "nvol": 0.1154,
+   "ngrowth": 0.5004,
+   "nvol_prev": 0.125,
+   "ngrowth_prev": 0.2223,
    "group": null
   },
   {
@@ -695,23 +661,23 @@
    "delta": 2,
    "growth": 0.667,
    "total": 10,
-   "nvol": 0.125,
-   "ngrowth": 0.2223,
-   "nvol_prev": 0.1034,
-   "ngrowth_prev": 0.2668,
+   "nvol": 0.1154,
+   "ngrowth": 0.5004,
+   "nvol_prev": 0.125,
+   "ngrowth_prev": 0.2223,
    "group": null
   },
   {
    "name": "画像認識",
    "cat": "機械学習",
    "recent": 2,
-   "prev": 9,
-   "delta": -7,
-   "growth": -0.636,
+   "prev": 7,
+   "delta": -5,
+   "growth": -0.556,
    "total": 59,
-   "nvol": 0.0833,
+   "nvol": 0.0769,
    "ngrowth": 0.0,
-   "nvol_prev": 0.069,
+   "nvol_prev": 0.0833,
    "ngrowth_prev": 0.0,
    "group": null
   },
@@ -723,24 +689,92 @@
    "delta": -1,
    "growth": -0.2,
    "total": 56,
-   "nvol": 0.0833,
+   "nvol": 0.0769,
    "ngrowth": 0.0,
-   "nvol_prev": 0.1034,
+   "nvol_prev": 0.0833,
    "ngrowth_prev": 0.0,
    "group": null
   },
   {
-   "name": "英語",
-   "cat": "進め方・プロセス",
+   "name": "pandas/NumPy",
+   "cat": "機械学習",
    "recent": 2,
-   "prev": 10,
-   "delta": -8,
-   "growth": -0.667,
-   "total": 54,
-   "nvol": 0.0833,
+   "prev": 3,
+   "delta": -1,
+   "growth": -0.2,
+   "total": 40,
+   "nvol": 0.0769,
    "ngrowth": 0.0,
-   "nvol_prev": 0.069,
+   "nvol_prev": 0.125,
+   "ngrowth_prev": 0.0833,
+   "group": null
+  },
+  {
+   "name": "React",
+   "cat": "アプリ開発",
+   "recent": 2,
+   "prev": 2,
+   "delta": 0,
+   "growth": 0.0,
+   "total": 32,
+   "nvol": 0.0769,
+   "ngrowth": 0.0,
+   "group": null
+  },
+  {
+   "name": "時系列分析",
+   "cat": "機械学習",
+   "recent": 2,
+   "prev": 4,
+   "delta": -2,
+   "growth": -0.333,
+   "total": 31,
+   "nvol": 0.0769,
+   "ngrowth": 0.0,
+   "nvol_prev": 0.125,
    "ngrowth_prev": 0.0,
+   "group": null
+  },
+  {
+   "name": "TensorFlow",
+   "cat": "機械学習",
+   "recent": 2,
+   "prev": 6,
+   "delta": -4,
+   "growth": -0.5,
+   "total": 29,
+   "nvol": 0.0769,
+   "ngrowth": 0.0,
+   "nvol_prev": 0.125,
+   "ngrowth_prev": 0.0,
+   "group": null
+  },
+  {
+   "name": "scikit-learn",
+   "cat": "機械学習",
+   "recent": 2,
+   "prev": 2,
+   "delta": 0,
+   "growth": 0.0,
+   "total": 28,
+   "nvol": 0.0769,
+   "ngrowth": 0.0,
+   "nvol_prev": 0.1667,
+   "ngrowth_prev": 0.6667,
+   "group": null
+  },
+  {
+   "name": "Dify",
+   "cat": "AI開発ツール",
+   "recent": 2,
+   "prev": 2,
+   "delta": 0,
+   "growth": 0.0,
+   "total": 25,
+   "nvol": 0.0769,
+   "ngrowth": 0.0,
+   "nvol_prev": 0.125,
+   "ngrowth_prev": 0.2223,
    "group": null
   },
   {
@@ -751,49 +785,51 @@
    "delta": -1,
    "growth": -0.2,
    "total": 25,
-   "nvol": 0.0833,
+   "nvol": 0.0769,
    "ngrowth": 0.0,
-   "nvol_prev": 0.0345,
-   "ngrowth_prev": 0.0,
-   "group": null
-  },
-  {
-   "name": "PostgreSQL",
-   "cat": "データ基盤",
-   "recent": 2,
-   "prev": 2,
-   "delta": 0,
-   "growth": 0.0,
-   "total": 21,
-   "nvol": 0.0833,
-   "ngrowth": 0.0,
-   "group": null
-  },
-  {
-   "name": "Kubernetes",
-   "cat": "クラウド基盤",
-   "recent": 2,
-   "prev": 2,
-   "delta": 0,
-   "growth": 0.0,
-   "total": 17,
-   "nvol": 0.0833,
-   "ngrowth": 0.0,
-   "nvol_prev": 0.069,
+   "nvol_prev": 0.0833,
    "ngrowth_prev": 0.0,
    "group": null
   },
   {
    "name": "Gemini",
    "cat": "生成AI",
-   "recent": 1,
-   "prev": 3,
-   "delta": -2,
-   "growth": -0.4,
-   "total": 22,
-   "nvol": 0.0417,
+   "recent": 2,
+   "prev": 2,
+   "delta": 0,
+   "growth": 0.0,
+   "total": 23,
+   "nvol": 0.0769,
    "ngrowth": 0.0,
-   "nvol_prev": 0.0345,
+   "nvol_prev": 0.0417,
+   "ngrowth_prev": 0.0,
+   "group": null
+  },
+  {
+   "name": "Azure AI Foundry",
+   "cat": "クラウド基盤",
+   "recent": 2,
+   "prev": 3,
+   "delta": -1,
+   "growth": -0.2,
+   "total": 7,
+   "nvol": 0.0769,
+   "ngrowth": 0.0,
+   "nvol_prev": 0.0417,
+   "ngrowth_prev": 0.0,
+   "group": null
+  },
+  {
+   "name": "英語",
+   "cat": "進め方・プロセス",
+   "recent": 1,
+   "prev": 9,
+   "delta": -8,
+   "growth": -0.727,
+   "total": 55,
+   "nvol": 0.0385,
+   "ngrowth": 0.0,
+   "nvol_prev": 0.0833,
    "ngrowth_prev": 0.0,
    "group": null
   },
@@ -805,8 +841,10 @@
    "delta": -2,
    "growth": -0.4,
    "total": 21,
-   "nvol": 0.0417,
+   "nvol": 0.0385,
    "ngrowth": 0.0,
+   "nvol_prev": 0.0417,
+   "ngrowth_prev": 0.0,
    "group": null
   },
   {
@@ -817,9 +855,9 @@
    "delta": -4,
    "growth": -0.571,
    "total": 11,
-   "nvol": 0.0417,
+   "nvol": 0.0385,
    "ngrowth": 0.0,
-   "nvol_prev": 0.069,
+   "nvol_prev": 0.0417,
    "ngrowth_prev": 0.0,
    "group": null
   },
@@ -847,7 +885,7 @@
    "total": 7,
    "nvol": 0.0,
    "ngrowth": 0.0,
-   "nvol_prev": 0.0345,
+   "nvol_prev": 0.0,
    "ngrowth_prev": 0.0,
    "group": null
   },
@@ -870,129 +908,129 @@
   "Python": [
    {
     "name": "機械学習",
-    "n": 150,
-    "rate": 0.404
+    "n": 152,
+    "rate": 0.403
    },
    {
     "name": "SQL",
-    "n": 138,
-    "rate": 0.372
+    "n": 142,
+    "rate": 0.377
    },
    {
     "name": "AWS",
-    "n": 134,
-    "rate": 0.361
+    "n": 137,
+    "rate": 0.363
    },
    {
     "name": "GCP",
-    "n": 97,
-    "rate": 0.261
+    "n": 100,
+    "rate": 0.265
    },
    {
     "name": "LLM",
-    "n": 97,
-    "rate": 0.261
+    "n": 98,
+    "rate": 0.26
    },
    {
     "name": "生成AI",
     "n": 91,
-    "rate": 0.245
+    "rate": 0.241
    }
   ],
   "SQL": [
    {
     "name": "Python",
-    "n": 138,
-    "rate": 0.642
+    "n": 142,
+    "rate": 0.648
    },
    {
     "name": "Tableau",
     "n": 73,
-    "rate": 0.34
+    "rate": 0.333
    },
    {
     "name": "BigQuery",
-    "n": 67,
-    "rate": 0.312
+    "n": 69,
+    "rate": 0.315
    },
    {
     "name": "DWH",
-    "n": 57,
+    "n": 58,
     "rate": 0.265
    },
    {
     "name": "機械学習",
-    "n": 54,
+    "n": 55,
     "rate": 0.251
    },
    {
     "name": "GCP",
-    "n": 51,
-    "rate": 0.237
+    "n": 53,
+    "rate": 0.242
    }
   ],
   "機械学習": [
    {
     "name": "Python",
-    "n": 150,
-    "rate": 0.785
+    "n": 152,
+    "rate": 0.788
    },
    {
     "name": "AWS",
-    "n": 61,
-    "rate": 0.319
+    "n": 62,
+    "rate": 0.321
    },
    {
     "name": "LLM",
     "n": 61,
-    "rate": 0.319
+    "rate": 0.316
    },
    {
     "name": "SQL",
-    "n": 54,
-    "rate": 0.283
+    "n": 55,
+    "rate": 0.285
    },
    {
     "name": "生成AI",
     "n": 50,
-    "rate": 0.262
+    "rate": 0.259
    },
    {
     "name": "要件定義",
-    "n": 48,
-    "rate": 0.251
+    "n": 50,
+    "rate": 0.259
    }
   ],
   "AWS": [
    {
     "name": "Python",
-    "n": 134,
-    "rate": 0.709
+    "n": 137,
+    "rate": 0.714
    },
    {
     "name": "GCP",
-    "n": 78,
-    "rate": 0.413
+    "n": 80,
+    "rate": 0.417
    },
    {
     "name": "機械学習",
-    "n": 61,
+    "n": 62,
     "rate": 0.323
    },
    {
     "name": "Azure",
     "n": 59,
-    "rate": 0.312
+    "rate": 0.307
    },
    {
     "name": "LLM",
-    "n": 57,
+    "n": 58,
     "rate": 0.302
    },
    {
     "name": "要件定義",
-    "n": 55,
-    "rate": 0.291
+    "n": 57,
+    "rate": 0.297
    }
   ],
   "生成AI": [
@@ -1030,129 +1068,161 @@
   "要件定義": [
    {
     "name": "Python",
-    "n": 74,
-    "rate": 0.46
+    "n": 78,
+    "rate": 0.473
    },
    {
     "name": "AWS",
-    "n": 55,
-    "rate": 0.342
+    "n": 57,
+    "rate": 0.345
+   },
+   {
+    "name": "機械学習",
+    "n": 50,
+    "rate": 0.303
    },
    {
     "name": "生成AI",
     "n": 49,
-    "rate": 0.304
-   },
-   {
-    "name": "機械学習",
-    "n": 48,
-    "rate": 0.298
+    "rate": 0.297
    },
    {
     "name": "Azure",
     "n": 42,
-    "rate": 0.261
+    "rate": 0.255
    },
    {
-    "name": "LLM",
-    "n": 40,
-    "rate": 0.248
+    "name": "GCP",
+    "n": 42,
+    "rate": 0.255
    }
   ],
   "LLM": [
    {
     "name": "Python",
-    "n": 97,
-    "rate": 0.655
+    "n": 98,
+    "rate": 0.658
    },
    {
     "name": "生成AI",
     "n": 74,
-    "rate": 0.5
+    "rate": 0.497
    },
    {
     "name": "機械学習",
     "n": 61,
-    "rate": 0.412
+    "rate": 0.409
    },
    {
     "name": "AWS",
-    "n": 57,
-    "rate": 0.385
+    "n": 58,
+    "rate": 0.389
    },
    {
     "name": "RAG",
-    "n": 57,
-    "rate": 0.385
+    "n": 58,
+    "rate": 0.389
    },
    {
     "name": "API設計",
-    "n": 51,
-    "rate": 0.345
+    "n": 52,
+    "rate": 0.349
    }
   ],
   "GCP": [
    {
     "name": "Python",
-    "n": 97,
-    "rate": 0.77
+    "n": 100,
+    "rate": 0.775
    },
    {
     "name": "AWS",
-    "n": 78,
-    "rate": 0.619
+    "n": 80,
+    "rate": 0.62
    },
    {
     "name": "SQL",
-    "n": 51,
-    "rate": 0.405
+    "n": 53,
+    "rate": 0.411
    },
    {
     "name": "BigQuery",
-    "n": 49,
-    "rate": 0.389
+    "n": 50,
+    "rate": 0.388
    },
    {
     "name": "Azure",
     "n": 48,
-    "rate": 0.381
+    "rate": 0.372
    },
    {
     "name": "API設計",
-    "n": 41,
-    "rate": 0.325
+    "n": 42,
+    "rate": 0.326
    }
   ],
   "PoC": [
    {
-    "name": "生成AI",
+    "name": "Python",
     "n": 56,
-    "rate": 0.471
+    "rate": 0.467
    },
    {
-    "name": "Python",
-    "n": 55,
-    "rate": 0.462
+    "name": "生成AI",
+    "n": 56,
+    "rate": 0.467
    },
    {
     "name": "LLM",
-    "n": 43,
-    "rate": 0.361
+    "n": 44,
+    "rate": 0.367
    },
    {
     "name": "AWS",
-    "n": 41,
-    "rate": 0.345
+    "n": 42,
+    "rate": 0.35
    },
    {
     "name": "機械学習",
     "n": 40,
-    "rate": 0.336
+    "rate": 0.333
    },
    {
-    "name": "Azure",
-    "n": 36,
-    "rate": 0.303
+    "name": "RAG",
+    "n": 37,
+    "rate": 0.308
+   }
+  ],
+  "Azure": [
+   {
+    "name": "Python",
+    "n": 81,
+    "rate": 0.711
+   },
+   {
+    "name": "AWS",
+    "n": 59,
+    "rate": 0.518
+   },
+   {
+    "name": "生成AI",
+    "n": 56,
+    "rate": 0.491
+   },
+   {
+    "name": "GCP",
+    "n": 48,
+    "rate": 0.421
+   },
+   {
+    "name": "LLM",
+    "n": 48,
+    "rate": 0.421
+   },
+   {
+    "name": "RAG",
+    "n": 47,
+    "rate": 0.412
    }
   ],
   "Tableau": [
@@ -1187,292 +1257,292 @@
     "rate": 0.307
    }
   ],
-  "Azure": [
-   {
-    "name": "Python",
-    "n": 80,
-    "rate": 0.708
-   },
-   {
-    "name": "AWS",
-    "n": 59,
-    "rate": 0.522
-   },
-   {
-    "name": "生成AI",
-    "n": 56,
-    "rate": 0.496
-   },
-   {
-    "name": "GCP",
-    "n": 48,
-    "rate": 0.425
-   },
-   {
-    "name": "LLM",
-    "n": 48,
-    "rate": 0.425
-   },
-   {
-    "name": "RAG",
-    "n": 46,
-    "rate": 0.407
-   }
-  ],
   "API設計": [
    {
     "name": "Python",
-    "n": 78,
-    "rate": 0.765
+    "n": 79,
+    "rate": 0.767
    },
    {
     "name": "LLM",
-    "n": 51,
-    "rate": 0.5
+    "n": 52,
+    "rate": 0.505
    },
    {
     "name": "生成AI",
     "n": 48,
-    "rate": 0.471
+    "rate": 0.466
    },
    {
     "name": "AWS",
-    "n": 43,
-    "rate": 0.422
+    "n": 44,
+    "rate": 0.427
    },
    {
     "name": "GCP",
-    "n": 41,
-    "rate": 0.402
+    "n": 42,
+    "rate": 0.408
    },
    {
     "name": "機械学習",
     "n": 35,
-    "rate": 0.343
+    "rate": 0.34
    }
   ],
   "BigQuery": [
    {
     "name": "SQL",
-    "n": 67,
-    "rate": 0.753
+    "n": 69,
+    "rate": 0.758
    },
    {
     "name": "Python",
-    "n": 54,
-    "rate": 0.607
+    "n": 56,
+    "rate": 0.615
    },
    {
     "name": "GCP",
-    "n": 49,
-    "rate": 0.551
+    "n": 50,
+    "rate": 0.549
    },
    {
     "name": "DWH",
-    "n": 39,
-    "rate": 0.438
+    "n": 40,
+    "rate": 0.44
    },
    {
     "name": "Looker",
     "n": 38,
-    "rate": 0.427
+    "rate": 0.418
    },
    {
     "name": "Tableau",
     "n": 37,
-    "rate": 0.416
+    "rate": 0.407
    }
   ],
   "RAG": [
    {
     "name": "生成AI",
     "n": 59,
-    "rate": 0.67
+    "rate": 0.656
    },
    {
     "name": "LLM",
-    "n": 57,
-    "rate": 0.648
+    "n": 58,
+    "rate": 0.644
    },
    {
     "name": "Python",
-    "n": 53,
-    "rate": 0.602
+    "n": 55,
+    "rate": 0.611
    },
    {
     "name": "Azure",
-    "n": 46,
-    "rate": 0.523
+    "n": 47,
+    "rate": 0.522
    },
    {
     "name": "AWS",
-    "n": 37,
-    "rate": 0.42
+    "n": 38,
+    "rate": 0.422
    },
    {
     "name": "PoC",
-    "n": 36,
-    "rate": 0.409
+    "n": 37,
+    "rate": 0.411
    }
   ],
   "AIエージェント": [
    {
     "name": "Python",
-    "n": 48,
-    "rate": 0.578
+    "n": 50,
+    "rate": 0.588
    },
    {
     "name": "LLM",
     "n": 45,
-    "rate": 0.542
+    "rate": 0.529
    },
    {
     "name": "生成AI",
     "n": 45,
-    "rate": 0.542
+    "rate": 0.529
+   },
+   {
+    "name": "RAG",
+    "n": 36,
+    "rate": 0.424
    },
    {
     "name": "PoC",
     "n": 35,
-    "rate": 0.422
-   },
-   {
-    "name": "RAG",
-    "n": 35,
-    "rate": 0.422
+    "rate": 0.412
    },
    {
     "name": "AWS",
     "n": 28,
-    "rate": 0.337
+    "rate": 0.329
    }
   ],
   "DWH": [
    {
     "name": "SQL",
-    "n": 57,
-    "rate": 0.687
+    "n": 58,
+    "rate": 0.69
    },
    {
     "name": "Python",
-    "n": 42,
-    "rate": 0.506
+    "n": 43,
+    "rate": 0.512
    },
    {
     "name": "BigQuery",
-    "n": 39,
-    "rate": 0.47
+    "n": 40,
+    "rate": 0.476
    },
    {
     "name": "ETL",
-    "n": 36,
-    "rate": 0.434
+    "n": 37,
+    "rate": 0.44
    },
    {
     "name": "Tableau",
     "n": 35,
-    "rate": 0.422
+    "rate": 0.417
    },
    {
-    "name": "AWS",
-    "n": 30,
-    "rate": 0.361
+    "name": "Snowflake",
+    "n": 31,
+    "rate": 0.369
    }
   ],
   "ETL": [
    {
     "name": "SQL",
-    "n": 50,
-    "rate": 0.649
+    "n": 51,
+    "rate": 0.654
    },
    {
     "name": "Python",
-    "n": 39,
-    "rate": 0.506
+    "n": 40,
+    "rate": 0.513
    },
    {
     "name": "DWH",
-    "n": 36,
-    "rate": 0.468
+    "n": 37,
+    "rate": 0.474
    },
    {
     "name": "GCP",
     "n": 32,
-    "rate": 0.416
+    "rate": 0.41
    },
    {
     "name": "BigQuery",
-    "n": 30,
-    "rate": 0.39
+    "n": 31,
+    "rate": 0.397
    },
    {
     "name": "Tableau",
     "n": 26,
-    "rate": 0.338
+    "rate": 0.333
    }
   ],
   "Docker": [
    {
     "name": "Python",
-    "n": 60,
-    "rate": 0.857
+    "n": 61,
+    "rate": 0.859
    },
    {
     "name": "GCP",
-    "n": 40,
-    "rate": 0.571
+    "n": 41,
+    "rate": 0.577
    },
    {
     "name": "API設計",
-    "n": 33,
-    "rate": 0.471
+    "n": 34,
+    "rate": 0.479
    },
    {
     "name": "AWS",
-    "n": 33,
-    "rate": 0.471
+    "n": 34,
+    "rate": 0.479
    },
    {
     "name": "Git",
     "n": 27,
-    "rate": 0.386
+    "rate": 0.38
    },
    {
     "name": "SQL",
-    "n": 26,
-    "rate": 0.371
+    "n": 27,
+    "rate": 0.38
+   }
+  ],
+  "Git": [
+   {
+    "name": "Python",
+    "n": 58,
+    "rate": 0.841
+   },
+   {
+    "name": "AWS",
+    "n": 35,
+    "rate": 0.507
+   },
+   {
+    "name": "機械学習",
+    "n": 33,
+    "rate": 0.478
+   },
+   {
+    "name": "SQL",
+    "n": 29,
+    "rate": 0.42
+   },
+   {
+    "name": "GCP",
+    "n": 28,
+    "rate": 0.406
+   },
+   {
+    "name": "Docker",
+    "n": 27,
+    "rate": 0.391
    }
   ],
   "Power BI": [
    {
     "name": "Tableau",
     "n": 37,
-    "rate": 0.544
+    "rate": 0.536
    },
    {
     "name": "SQL",
-    "n": 35,
-    "rate": 0.515
+    "n": 36,
+    "rate": 0.522
    },
    {
     "name": "Python",
-    "n": 29,
-    "rate": 0.426
+    "n": 30,
+    "rate": 0.435
    },
    {
     "name": "DWH",
-    "n": 21,
-    "rate": 0.309
+    "n": 22,
+    "rate": 0.319
+   },
+   {
+    "name": "要件定義",
+    "n": 17,
+    "rate": 0.246
    },
    {
     "name": "Looker",
     "n": 16,
-    "rate": 0.235
-   },
-   {
-    "name": "要件定義",
-    "n": 16,
-    "rate": 0.235
+    "rate": 0.232
    }
   ],
   "OpenAI API": [
@@ -1507,38 +1577,6 @@
     "rate": 0.448
    }
   ],
-  "Git": [
-   {
-    "name": "Python",
-    "n": 55,
-    "rate": 0.833
-   },
-   {
-    "name": "AWS",
-    "n": 34,
-    "rate": 0.515
-   },
-   {
-    "name": "機械学習",
-    "n": 32,
-    "rate": 0.485
-   },
-   {
-    "name": "Docker",
-    "n": 27,
-    "rate": 0.409
-   },
-   {
-    "name": "GCP",
-    "n": 27,
-    "rate": 0.409
-   },
-   {
-    "name": "SQL",
-    "n": 26,
-    "rate": 0.394
-   }
-  ],
   "画像認識": [
    {
     "name": "Python",
@@ -1569,6 +1607,38 @@
     "name": "TensorFlow",
     "n": 12,
     "rate": 0.203
+   }
+  ],
+  "Snowflake": [
+   {
+    "name": "AWS",
+    "n": 34,
+    "rate": 0.596
+   },
+   {
+    "name": "SQL",
+    "n": 34,
+    "rate": 0.596
+   },
+   {
+    "name": "Python",
+    "n": 32,
+    "rate": 0.561
+   },
+   {
+    "name": "DWH",
+    "n": 31,
+    "rate": 0.544
+   },
+   {
+    "name": "ETL",
+    "n": 17,
+    "rate": 0.298
+   },
+   {
+    "name": "GCP",
+    "n": 16,
+    "rate": 0.281
    }
   ],
   "アジャイル": [
@@ -1667,68 +1737,36 @@
     "rate": 0.25
    }
   ],
-  "Snowflake": [
-   {
-    "name": "AWS",
-    "n": 33,
-    "rate": 0.6
-   },
-   {
-    "name": "SQL",
-    "n": 32,
-    "rate": 0.582
-   },
-   {
-    "name": "DWH",
-    "n": 30,
-    "rate": 0.545
-   },
-   {
-    "name": "Python",
-    "n": 30,
-    "rate": 0.545
-   },
-   {
-    "name": "ETL",
-    "n": 16,
-    "rate": 0.291
-   },
-   {
-    "name": "GCP",
-    "n": 16,
-    "rate": 0.291
-   }
-  ],
   "英語": [
    {
     "name": "Python",
-    "n": 27,
-    "rate": 0.5
+    "n": 28,
+    "rate": 0.509
+   },
+   {
+    "name": "要件定義",
+    "n": 18,
+    "rate": 0.327
    },
    {
     "name": "SQL",
     "n": 17,
-    "rate": 0.315
-   },
-   {
-    "name": "要件定義",
-    "n": 17,
-    "rate": 0.315
+    "rate": 0.309
    },
    {
     "name": "LLM",
     "n": 16,
-    "rate": 0.296
+    "rate": 0.291
    },
    {
     "name": "機械学習",
-    "n": 14,
-    "rate": 0.259
+    "n": 15,
+    "rate": 0.273
    },
    {
     "name": "生成AI",
     "n": 14,
-    "rate": 0.259
+    "rate": 0.255
    }
   ],
   "深層学習": [

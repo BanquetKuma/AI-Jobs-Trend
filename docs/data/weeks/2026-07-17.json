@@ -295,6 +295,7 @@
    "is_new": true,
    "techs": [
     "AIエージェント",
+    "Azure AI Foundry",
     "Copilot Studio",
     "Gemini",
     "生成AI",
@@ -302,6 +303,7 @@
    ],
    "techs_req": [
     "AIエージェント",
+    "Azure AI Foundry",
     "Copilot Studio",
     "要件定義"
    ],

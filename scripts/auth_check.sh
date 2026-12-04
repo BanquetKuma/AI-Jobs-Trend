@@ -19,10 +19,33 @@ LOG="logs/auth-check.log"
 problems=()
 
 # --- GitHub: push の認証が通るか ---
+# push は gh のログインではなく、このリポジトリ専用の fine-grained token で行う
+# （gh のトークンが毎週のように失効したため、2026-12-04 に切り替えた）。
+# トークンは $PAT に置き、.git/config のリポジトリ専用ヘルパーが読む。設定し直すとき:
+#   git config --local --add credential.https://github.com.helper ""
+#   git config --local --add credential.https://github.com.helper \
+#     '!f() { test "$1" = get && echo username=x-access-token && printf "password=%s\n" "$(cat ~/.config/ai-jobs-trend/github_pat)"; }; f'
+PAT="$HOME/.config/ai-jobs-trend/github_pat"
+PAT_WARN_DAYS=14
+RENEW="https://github.com/settings/personal-access-tokens で「AI-Jobs-Trend mini PC」を再生成（Regenerate）し、
+  read -rs t && printf '%s' \"\$t\" > $PAT && unset t で保存し直してください。"
+
 # 公開リポジトリは読むだけなら認証が要らないので、push --dry-run で書き込み側を確かめる。
 if ! out=$(GIT_TERMINAL_PROMPT=0 timeout 60 git push --dry-run origin HEAD:refs/heads/main 2>&1); then
   problems+=("GitHub: push の認証が通りません（${out:0:200}）。
-  BROWSER=true gh auth login -h github.com -p https -w -s workflow でログインし直してください。")
+  $RENEW")
+fi
+
+# トークンの有効期限が近づいたら、切れる前に知らせる
+exp=$(curl -sI --max-time 30 -H "Authorization: Bearer $(cat "$PAT" 2>/dev/null)" \
+        https://api.github.com/repos/BanquetKuma/AI-Jobs-Trend \
+      | sed -n 's/^github-authentication-token-expiration: *//Ip' | tr -d '\r')
+if [ -n "$exp" ]; then
+  days=$(( ($(date -d "$exp" +%s) - $(date +%s)) / 86400 ))
+  if [ "$days" -le "$PAT_WARN_DAYS" ]; then
+    problems+=("GitHub: push 用トークンの有効期限まで残り ${days} 日です（$(date -d "$exp" '+%Y-%m-%d %H:%M')）。
+  $RENEW")
+  fi
 fi
 
 # --- Claude: 実際に1回呼んで、ログインの更新まで通るか ---

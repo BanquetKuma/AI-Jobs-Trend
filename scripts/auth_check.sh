@@ -1,17 +1,17 @@
 #!/usr/bin/env bash
-# 毎朝のログイン確認。Windowsタスクスケジューラから WSL 経由で呼ばれる。
+# 毎朝のログイン確認。Windowsタスクスケジューラから Git Bash で呼ばれる。
 #
-#   schtasks /Create /TN "AI-Jobs-Trend AuthCheck" /SC DAILY /ST 08:00 \
-#     /TR "wsl.exe -d Ubuntu-24.04 -- /mnt/c/dev/AI-Jobs-Trend/scripts/auth_check.sh"
+#   "C:\Program Files\Git\bin\bash.exe" -lc "/c/dev/AI-Jobs-Trend/scripts/auth_check.sh"
+#
+# WSL からも動く（scripts/env.sh が環境の違いを吸収する）。
 #
 # 2026-11-13〜27 に GitHub と Claude のログイン切れが金曜19時の本番で初めて
 # 発覚し、公開が遅れた。切れた日のうちに Gmail で知らせ、金曜までに直せるようにする。
 # 通知は Claude を経由しない notify.sh（Apps Script）なので、Claude が切れていても届く。
 set -uo pipefail
 
-REPO=/mnt/c/dev/AI-Jobs-Trend
-CLAUDE=/home/banqu/.local/bin/claude
-NO_PLUGINS='{"enabledPlugins":{"superpowers@claude-plugins-official":false}}'  # weekly_update.sh と同じ
+# REPO / CLAUDE / NO_PLUGINS を環境に合わせて決める
+. "$(dirname "${BASH_SOURCE[0]}")/env.sh"
 
 cd "$REPO" || exit 1
 mkdir -p logs

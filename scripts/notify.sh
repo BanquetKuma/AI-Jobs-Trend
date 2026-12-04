@@ -41,13 +41,18 @@ if [ -z "$URL" ] || [ -z "$TOKEN" ]; then
   echo "notify: $CONF に URL と TOKEN が無いため、メールは送りませんでした" >&2
   exit 0
 fi
+# 件名と本文はファイルから渡す。Windows の curl は引数の日本語を cp932 に変換して
+# 送るため、引数に直接書くと文字化けする。ファイルの中身は UTF-8 のまま送られる。
+# パスの変換に頼らないよう、一時ディレクトリに移動して相対パスで指定する。
+TMPD=$(mktemp -d)
+printf '%s' "$TITLE" > "$TMPD/subject"
+printf '%s\n\n（%s %s）' "$BODY" "$(hostname)" "$(date '+%Y-%m-%d %H:%M')" > "$TMPD/body"
 # 合言葉はコマンドラインに出さず標準入力から渡す
-res=$(printf '%s' "$TOKEN" | curl -sS -L --max-time 30 \
+res=$(cd "$TMPD" && printf '%s' "$TOKEN" | curl -sS -L --max-time 30 \
   --data-urlencode "token@-" \
-  --data-urlencode "subject=$TITLE" \
-  --data-urlencode "body=$BODY
-
-（$(hostname) $(date '+%Y-%m-%d %H:%M')）" \
+  --data-urlencode "subject@subject" \
+  --data-urlencode "body@body" \
   "$URL" 2>&1)
+rm -rf "$TMPD"
 [ "$res" = "ok" ] || echo "notify: メール送信に失敗しました: ${res:0:200}" >&2
 exit 0

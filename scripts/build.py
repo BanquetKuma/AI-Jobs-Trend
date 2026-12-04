@@ -239,7 +239,8 @@ def merge(existing, fresh):
 
 def write_json(path, obj):
     os.makedirs(os.path.dirname(path), exist_ok=True)
-    with open(path, "w", encoding="utf-8") as f:
+    # newline="\n": Windows の Python は既定で CRLF を書き、全ファイルが差分になる
+    with open(path, "w", encoding="utf-8", newline="\n") as f:
         json.dump(obj, f, ensure_ascii=False, indent=1, sort_keys=False)
         f.write("\n")
 
@@ -651,7 +652,7 @@ def main():
             pass
 
     # message_id は Gmail のスレッド識別子。公開リポジトリに残す必要がないので落とす。
-    with open(PROJECTS_PATH, "w", encoding="utf-8") as f:
+    with open(PROJECTS_PATH, "w", encoding="utf-8", newline="\n") as f:
         for r in records:
             row = {k: v for k, v in r.items() if k != "message_id"}
             f.write(json.dumps(row, ensure_ascii=False, sort_keys=True) + "\n")

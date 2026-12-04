@@ -1,8 +1,10 @@
 #!/usr/bin/env bash
-# 毎週金曜の自動更新。Windowsタスクスケジューラから WSL 経由で呼ばれる。
+# 毎週金曜の自動更新。Windowsタスクスケジューラから Git Bash で呼ばれる。
 #
-#   schtasks /Create /TN "AI-Jobs-Trend Weekly" /SC WEEKLY /D FRI /ST 19:00 \
-#     /TR "wsl.exe -d Ubuntu-24.04 -- /mnt/c/dev/AI-Jobs-Trend/scripts/weekly_update.sh"
+#   "C:\Program Files\Git\bin\bash.exe" -lc "/c/dev/AI-Jobs-Trend/scripts/weekly_update.sh"
+#
+# WSL からも動く（scripts/env.sh が環境の違いを吸収する）:
+#   wsl.exe -d Ubuntu-24.04 -- /mnt/c/dev/AI-Jobs-Trend/scripts/weekly_update.sh
 #
 # 未処理メールが無ければ何も変更せず終了するので、何度実行しても無害。
 #
@@ -12,13 +14,9 @@
 # (3) トークンの残り時間をログに残して原因を特定できるようにする。
 set -uo pipefail
 
-REPO=/mnt/c/dev/AI-Jobs-Trend
-CLAUDE=/home/banqu/.local/bin/claude
-# 無人実行では superpowers プラグインを切る。起動時フックが手順を差し込み、
-# 計画や確認を挟んでスキルの動きが変わるのを防ぐ（対話セッションでは有効のまま）。
-NO_PLUGINS='{"enabledPlugins":{"superpowers@claude-plugins-official":false}}'
-CREDS=/home/banqu/.claude/.credentials.json
-WARN_DAYS=7          # リフレッシュトークンの残りがこれ以下なら事前警告
+# REPO / CLAUDE / CREDS / PY / NO_PLUGINS を環境に合わせて決める
+. "$(dirname "${BASH_SOURCE[0]}")/env.sh"
+WARN_DAYS=7         # リフレッシュトークンの残りがこれ以下なら事前警告
 
 cd "$REPO" || exit 1
 mkdir -p logs
@@ -29,7 +27,7 @@ notify() { "$REPO/scripts/notify.sh" "$1" "$2" >>"$LOG" 2>&1; }
 
 # --- 認証の残り時間を測る。失敗しても実行は止めない ---
 # 今回の障害では、この情報が無かったために原因を確定できなかった。
-refresh_days=$(python3 - "$CREDS" <<'PY' 2>/dev/null || echo ""
+refresh_days=$("$PY" - "$CREDS" <<'PY' 2>/dev/null || echo ""
 import json, sys, datetime as dt
 d = json.load(open(sys.argv[1], encoding="utf-8"))["claudeAiOauth"]
 now = dt.datetime.now(dt.timezone.utc).timestamp() * 1000
@@ -41,7 +39,7 @@ PY
   echo "=== $(date -Is) 週次更新を開始 ==="
   echo "--- 診断情報 ---"
   "$CLAUDE" --version 2>&1 | sed 's/^/claude: /'
-  python3 - "$CREDS" <<'PY' 2>&1 || echo "認証情報を読めませんでした"
+  "$PY" - "$CREDS" <<'PY' 2>&1 || echo "認証情報を読めませんでした"
 import json, sys, datetime as dt
 d = json.load(open(sys.argv[1], encoding="utf-8"))["claudeAiOauth"]
 now = dt.datetime.now(dt.timezone.utc)
@@ -77,7 +75,9 @@ PROMPT='.claude/skills/ai-jobs-update/SKILL.md を読み、その手順に従っ
 # 出力は一時ファイルに受ける。ログに直接追記すると、同じ日に複数回動いたときに
 # 過去の実行分まで grep が拾ってしまう。
 OUT=$(mktemp)
-"$CLAUDE" -p "$PROMPT" --settings "$NO_PLUGINS" \
+# --add-dir: 完了メールの宛先（notify_to）はリポジトリの外にある。Windows の claude は
+# 作業ディレクトリ外の読み取りを拒否するので、設定フォルダを明示的に許可する。
+"$CLAUDE" -p "$PROMPT" --settings "$NO_PLUGINS" --add-dir "$HOME/.config/ai-jobs-trend" \
   --allowedTools \
     "mcp__claude_ai_Gmail__search_threads" \
     "mcp__claude_ai_Gmail__get_thread" \
@@ -99,7 +99,7 @@ if git fetch -q origin main 2>>"$LOG"; then
     rm -f "$OUT"
     echo "fail $(date -Is) push されていないコミット ${ahead} 件" > "$STATE"
     notify "AI案件トレンド: GitHub への push が失敗しています" \
-           "集計は済んでいますが、push されていないコミットが ${ahead} 件あり、公開サイトが更新されていません。gh auth status でログインを確認し、$REPO で git push してください。"
+           "集計は済んでいますが、push されていないコミットが ${ahead} 件あり、公開サイトが更新されていません。push 用トークン（~/.config/ai-jobs-trend/github_pat）を確認し、$REPO で git push してください。"
     exit 1
   fi
 else

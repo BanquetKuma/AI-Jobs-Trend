@@ -11,7 +11,8 @@ description: エッジテクノロジーの週次AI案件メールを取り込�
 **冪等**に作ってある。未処理メールが無ければ何も変更せず終了すること。
 これが停止条件であり、`/loop` から高頻度で叩かれても無害である前提を壊さないこと。
 
-作業ディレクトリは `/mnt/c/dev/AI-Jobs-Trend`。
+作業ディレクトリはリポジトリのルート（Windows の Git Bash では `/c/dev/AI-Jobs-Trend`、
+WSL では `/mnt/c/dev/AI-Jobs-Trend`）。以下のコマンドはすべてルートで実行する。
 
 ## 手順
 
@@ -87,7 +88,7 @@ import json; print('\n'.join(json.load(open('data/state.json'))['processed']))" 
 ### 5. 集計を再生成する
 
 ```bash
-cd /mnt/c/dev/AI-Jobs-Trend && python3 scripts/build.py
+python3 scripts/build.py
 ```
 
 標準出力の `weeks` と `top10` に目を通し、週数が1つ増えていることを確認する。
@@ -132,7 +133,7 @@ cd /mnt/c/dev/AI-Jobs-Trend && python3 scripts/build.py
 ### 7. コミットして push する
 
 ```bash
-cd /mnt/c/dev/AI-Jobs-Trend && git status --short && git diff --stat
+git status --short && git diff --stat
 ```
 
 差分が無ければ何もしない。差分があれば:

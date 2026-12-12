@@ -18,6 +18,22 @@ mkdir -p logs
 LOG="logs/auth-check.log"
 problems=()
 
+# --- 生存の合図 ---
+# PC が止まっている・サインインしていない間は、このスクリプト自体が動かず通知も出せない
+# （2026-12-05〜12 に1週間気づけなかった）。毎朝 Apps Script に合図を送り、26時間
+# 途絶えたら Apps Script 側（checkHeartbeat）がメールを出す。ログイン確認の成否とは
+# 関係なく送り、失敗しても本体は止めない。
+CONF="$HOME/.config/ai-jobs-trend/mail_alert"
+HB_URL=$(sed -n 's/^URL=//p' "$CONF" 2>/dev/null)
+HB_TOKEN=$(sed -n 's/^TOKEN=//p' "$CONF" 2>/dev/null)
+if [ -n "$HB_URL" ] && [ -n "$HB_TOKEN" ]; then
+  hb=$(printf '%s' "$HB_TOKEN" | curl -sS -L --max-time 30 \
+    --data-urlencode "token@-" --data-urlencode "kind=heartbeat" "$HB_URL" 2>&1)
+  [ "$hb" = "ok" ] || echo "$(date -Is) 合図の送信に失敗: ${hb:0:200}" >>"$LOG"
+else
+  echo "$(date -Is) $CONF に URL と TOKEN が無いため、合図は送りませんでした" >>"$LOG"
+fi
+
 # --- GitHub: push の認証が通るか ---
 # push は gh のログインではなく、このリポジトリ専用の fine-grained token で行う
 # （gh のトークンが毎週のように失効したため、2026-12-04 に切り替えた）。

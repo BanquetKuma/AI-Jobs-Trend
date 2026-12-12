@@ -23,6 +23,21 @@ mkdir -p logs
 LOG="logs/weekly-$(date +%Y-%m-%d).log"
 STATE="logs/.last_run"
 
+# --- 二重起動を防ぐ ---
+# タスクは「実行し損ねたらサインイン時にすぐ実行」の設定なので、PC が長く止まった後は
+# 金曜分と土曜分が同時に起動する。2つの claude が同時に取り込みと commit をしないよう、
+# 後から来た方は何もせず終わる。2時間以上前のロックは異常終了の残りとみなして奪う。
+LOCK="logs/.weekly.lock"
+if ! mkdir "$LOCK" 2>/dev/null; then
+  if [ -n "$(find "$LOCK" -maxdepth 0 -mmin +120 2>/dev/null)" ]; then
+    rmdir "$LOCK" 2>/dev/null; mkdir "$LOCK" 2>/dev/null || exit 0
+  else
+    echo "=== $(date -Is) 別の実行が進行中のため、何もせず終了 ===" >>"$LOG"
+    exit 0
+  fi
+fi
+trap 'rmdir "$LOCK" 2>/dev/null' EXIT
+
 notify() { "$REPO/scripts/notify.sh" "$1" "$2" >>"$LOG" 2>&1; }
 
 # --- 認証の残り時間を測る。失敗しても実行は止めない ---
